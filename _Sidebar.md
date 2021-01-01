@@ -4,7 +4,7 @@
 
 ---
 
-#### 2021년 1월
+#### :snowflake: 2021년 1월 :snowflake:
 
 <details>
     <summary>1주차</summary>
